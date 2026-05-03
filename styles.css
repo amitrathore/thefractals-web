@@ -259,6 +259,16 @@ h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
     margin-top: 4rem;
 }
 
+.footer-link {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-link:hover {
+    color: var(--color-secondary);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .nav-links {
